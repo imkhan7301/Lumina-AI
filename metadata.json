@@ -1,0 +1,7 @@
+{
+  "name": "Lumina AI - Smart Workspace",
+  "description": "An AI-powered dashboard that synchronizes and organizes your digital life, featuring intelligent email summarization, calendar optimization, and proactive task management driven by Gemini.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
